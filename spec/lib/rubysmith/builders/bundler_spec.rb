@@ -92,7 +92,7 @@ RSpec.describe Rubysmith::Builders::Bundler do
 
 
         group :tools do
-          gem "debug", "~> 1.11"
+          gem "debug", "~> 1.13"
         end
       CONTENT
     end
@@ -293,7 +293,7 @@ RSpec.describe Rubysmith::Builders::Bundler do
 
           group :tools do
             gem "amazing_print", "~> 3.0"
-            gem "debug", "~> 1.11"
+            gem "debug", "~> 1.13"
             gem "irb-kit", "~> 2.2"
             gem "repl_type_completor", "~> 0.1"
           end
@@ -338,7 +338,7 @@ RSpec.describe Rubysmith::Builders::Bundler do
 
           group :tools do
             gem "amazing_print", "~> 3.0"
-            gem "debug", "~> 1.11"
+            gem "debug", "~> 1.13"
             gem "irb-kit", "~> 2.2"
             gem "repl_type_completor", "~> 0.1"
           end
