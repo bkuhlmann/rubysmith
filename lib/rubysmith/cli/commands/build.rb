@@ -16,7 +16,6 @@ module Rubysmith
           Builders::Documentation::Readme,
           Builders::Documentation::Citation,
           Builders::Documentation::License,
-          Builders::Documentation::Version,
           Builders::Git::Setup,
           Builders::Git::Ignore,
           Builders::Git::Safe,

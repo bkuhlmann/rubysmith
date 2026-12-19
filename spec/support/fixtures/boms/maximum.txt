@@ -29,4 +29,3 @@ test/README.adoc
 test/spec/lib/test_spec.rb
 test/spec/spec_helper.rb
 test/spec/support/shared_contexts/temp_dir.rb
-test/VERSIONS.adoc
