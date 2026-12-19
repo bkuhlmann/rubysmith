@@ -3,7 +3,7 @@
 require "refinements/pathname"
 
 module Rubysmith
-  # Represents a pathway which has source start and destination end.
+  # Represents a start and end path.
   Pathway = Struct.new :start_root, :start_path, :end_root do
     using Refinements::Pathname
 
